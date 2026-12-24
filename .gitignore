@@ -1,0 +1,40 @@
+# Build / grader output
+/output/
+output/
+out/
+out2/
+out3/
+dist/
+build/
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.Python
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Secrets / local config
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*
+*secret*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
